@@ -23,7 +23,7 @@ class Solution:
         q = deque([root])
         while q:
             size = len(q)
-            for i in range(q):
+            for i in range(size):
                 node = q.popleft() # 队列后进先出（顺序出）
                 if i == size - 1:
                     res.append(node.val)
